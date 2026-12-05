@@ -2,7 +2,7 @@
 
 Interfaz gráfica de un sistema automatizado para **estacionamientos pequeños**, con registro de entradas apoyado por una cámara que lee el tipo de vehículo y la placa. Caso de estudio: un estacionamiento en Misantla, Veracruz.
 
-Proyecto de tesis de **Ingeniería en Tecnologías de la Información y Comunicaciones** (Instituto Tecnológico Superior de Misantla). Yo hice la interfaz, es decir, la Vista del sistema. El backend y la visión por computadora los hizo mi compañero Jesús Ríos Ramírez.
+Proyecto de tesis de **Ingeniería en Tecnologías de la Información y Comunicaciones** (Instituto Tecnológico Superior de Misantla). Lo hicimos en equipo de dos: yo hice la interfaz, es decir, la Vista del sistema, y también participé en el backend.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="capturas/entrada-oscuro.jpg">
@@ -59,13 +59,13 @@ El encargado también puede trabajar desde el celular:
 
 ## Cómo está armado
 
-El sistema sigue el modelo Vista Controlador. Mi parte es la Vista.
+El sistema sigue el modelo Vista Controlador. Mi parte principal es la Vista y también participé en el backend.
 
 ```mermaid
 flowchart LR
     U[Encargado, administrador y cliente] --> V["Interfaz (Vue 3)<br/>mi parte"]
-    V -- "peticiones HTTP" --> A["API en Laravel + MySQL<br/>(Jesús Ríos Ramírez)"]
-    V -- "video y detecciones" --> C["Servicio de visión en Python<br/>YOLOv8 + lectura de placas<br/>(Jesús Ríos Ramírez)"]
+    V -- "peticiones HTTP" --> A["API en Laravel + MySQL<br/>(participé)"]
+    V -- "video y detecciones" --> C["Servicio de visión en Python<br/>YOLOv8 + lectura de placas"]
 ```
 
 El cobro se calcula en el servidor (tarifa por hora, tolerancia opcional y cobro mínimo que configura el administrador), así que no depende del navegador.
@@ -91,10 +91,11 @@ Pruebas en laboratorio controlado, con la cámara de una laptop (1280×720) y fo
 - Una cámara mejor, a distancia fija de la entrada.
 - Instalarlo en el estacionamiento y publicarlo en un servidor para otros negocios.
 
-## Autores
+## Equipo
 
-- **Jose Juan Juarez Martinez**: diseño e implementación de la interfaz · [Portafolio](https://zerofuann.vercel.app) · [LinkedIn](https://www.linkedin.com/in/josejuanjuarezmartinez)
-- **Jesús Ríos Ramírez**: backend y visión por computadora
+Proyecto en equipo de dos.
+
+- **Jose Juan Juarez Martinez**: diseño e implementación de la interfaz y participación en el backend · [Portafolio](https://zerofuann.vercel.app) · [LinkedIn](https://www.linkedin.com/in/josejuanjuarezmartinez)
 
 Las fotos de vehículos que aparecen en la cámara son de Wikimedia Commons con licencias libres. Las capturas usan datos de ejemplo.
 
